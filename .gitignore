@@ -10,3 +10,8 @@ wheels/
 .venv
 .idea
 .aider*
+
+# Ignore environment-like files with VAR=value patterns (prevents accidental command output capture)
+/*=*
+.env
+/celerybeat-schedule
